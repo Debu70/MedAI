@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg-base:    #020817;
+  --bg-surface: #0f172a;
+  --bg-card:    #1e293b;
+  --border:     #334155;
+
+  --text-primary: #e2e8f0;
+  --text-muted:   #94a3b8;
+  --text-dim:     #64748b;
+  --text-faint:   #475569;
+
+  --cyan:   #06b6d4;
+  --blue:   #3b82f6;
+  --purple: #8b5cf6;
+  --violet: #a78bfa;
+  --green:  #34d399;
+  --red:    #f87171;
+  --yellow: #fcd34d;
+
+  --font-sans:    'DM Sans', 'Segoe UI', sans-serif;
+  --font-display: 'DM Serif Display', serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, button { font-family: var(--font-sans); }
+input::placeholder { color: var(--text-faint); }
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.fade-in { animation: fadeSlideUp 0.35s ease both; }
+.spin    { animation: spin 1s linear infinite; display: inline-block; }
